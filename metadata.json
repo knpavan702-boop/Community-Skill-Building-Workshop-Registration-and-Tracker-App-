@@ -1,0 +1,6 @@
+{
+  "name": "CivicCraft Commons",
+  "description": "Community skill-building workshop registration, capacity management, and attendance tracking platform for administrators, trainers, and participants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
